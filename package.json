@@ -1,0 +1,45 @@
+{
+  "name": "@foreverse-app/character-card-tools",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript library and CLI for SillyTavern character cards (CCv1/v2/v3 PNG, JSON, .charx): import checkup, version conversion, field/lorebook diff, lorebook trigger simulation, and regex pipeline testing.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./card-parse": "./src/card-parse.ts",
+    "./card-convert": "./src/card-convert.ts",
+    "./card-diff": "./src/card-diff.ts",
+    "./lore-sim": "./src/lore-sim.ts",
+    "./regex-sim": "./src/regex-sim.ts"
+  },
+  "bin": {
+    "character-card-tools": "./bin/cct.ts",
+    "cct": "./bin/cct.ts"
+  },
+  "scripts": {
+    "test": "node --test test/tools.test.ts"
+  },
+  "keywords": [
+    "sillytavern",
+    "character-card",
+    "chara-card-v3",
+    "charx",
+    "lorebook",
+    "worldbook",
+    "ai-roleplay",
+    "png-metadata",
+    "regex",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/foreverse-app/character-card-tools.git"
+  },
+  "homepage": "https://github.com/foreverse-app/character-card-tools#readme",
+  "bugs": {
+    "url": "https://github.com/foreverse-app/character-card-tools/issues"
+  }
+}
